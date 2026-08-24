@@ -1,0 +1,21 @@
+# Données personnelles — ne jamais versionner / pousser
+PROFILE.md
+APPLY-DATA.md
+APPLICATIONS.md
+PROJECTS.md
+jobs-match-score.csv
+
+# CV avec infos perso
+cv/CV-Aymane-Hajli.html
+cv/CV-MAF-RODA-vision.html
+cv/*.pdf
+*.pdf
+
+# Secrets / env
+.env
+.env.*
+
+# Session locale Cursor / Playwright
+.cursor/mcp.json
+playwright-linkedin-profile/
+.cursor/playwright-linkedin-profile/

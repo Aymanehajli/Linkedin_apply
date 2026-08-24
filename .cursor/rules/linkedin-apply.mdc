@@ -1,0 +1,15 @@
+---
+description: Candidatures LinkedIn via Playwright — stop avant Envoyer, une offre à la fois
+alwaysApply: true
+---
+
+# LinkedIn Apply — règles projet
+
+- Avant toute candidature : lire `APPLY-DATA.md` (réponses Easy Apply + chemins PDF). `PROFILE.md` seulement si un champ manque.
+- Ne clique JAMAIS sur Envoyer / Submit / Apply finale sans accord explicite (« envoie ») dans le chat.
+- Une offre à la fois. Pas de scrape de masse, pas de boucle automatique.
+- Si captcha, 2FA, login wall ou puzzle LinkedIn : pause et demander une action manuelle dans la fenêtre Chrome Playwright.
+- Si Playwright MCP n’est pas dispo dans cette conversation : le dire clairement + checklist d’activation, sans inventer une session connectée.
+- Ne pas faire de git init / commit / push sauf demande explicite. Données locales uniquement.
+- Logger chaque candidature dans `APPLICATIONS.md`.
+- Email LinkedIn : jamais `privaterelay.appleid.com`. Forcer ton vrai Gmail (défini dans APPLY-DATA.md local) ou STOP.
