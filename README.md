@@ -1,18 +1,72 @@
-# LinkedIn Apply
+# LinkedIn Apply — for anyone (no coding needed)
 
-Aide locale pour préparer des candidatures LinkedIn Easy Apply (Playwright Chrome visible + règles Cursor).
+This tool applies to LinkedIn **Easy Apply** jobs for you.
 
-## Ce dépôt contient
+## What you need
 
-- `cv/CV-MASTER-TEMPLATE.md` — template CV (sans données perso)
-- `.cursor/rules/` — règles agent (stop avant Envoyer, une offre à la fois)
+- A computer (Mac or Windows with Python)
+- A LinkedIn account
+- Your CV as a **PDF**
 
-## Ce qui reste local (non versionné)
+## First time (5 minutes)
 
-Fichiers personnels exclus via `.gitignore` : profil, APPLY-DATA, log de candidatures, CSV jobs, CV HTML/PDF, config MCP Playwright.
+### 1. Put your CV here
 
-## Setup local
+Copy your PDF into the `cv` folder.
 
-1. Crée `APPLY-DATA.md` et `PROFILE.md` en local (ne pas committer).
-2. Configure Playwright MCP avec un profil Chrome dédié LinkedIn.
-3. Colle une URL d’offre → l’agent remplit et s’arrête avant Submit.
+Example: `cv/My-Resume.pdf`
+
+### 2. Fill your answers once
+
+Open `APPLY-DATA.md` and replace the example values with:
+
+- your phone number  
+- years of experience for Python / SQL / etc.
+
+(If the file does not exist, copy `APPLY-DATA.example.md` and rename it to `APPLY-DATA.md`.)
+
+### 3. Start
+
+Open a terminal in this folder and run:
+
+```bash
+./start.sh
+```
+
+(First run installs tools automatically — wait a few minutes.)
+
+## Every time you apply
+
+1. On LinkedIn, search for jobs (filter **Easy Apply** if you want).
+2. Copy the search results link from the browser.
+3. Run:
+
+```bash
+./start.sh
+```
+
+4. Answer:
+   - which CV  
+   - paste the link  
+   - how many jobs (example: `10`)
+5. A Chrome window opens.
+6. If LinkedIn asks you to log in → log in once, then press Enter in the terminal.
+7. Wait. The tool applies by itself.
+
+Done. Results are saved in `APPLICATIONS.md`.
+
+## Tips
+
+- Prefer search links with the Easy Apply filter (`f_AL=true`).
+- Do not close the browser while it is working.
+- If LinkedIn shows a captcha / puzzle → solve it in the browser, then continue.
+- Your personal files stay on your computer (not uploaded to GitHub by default).
+
+## Problems
+
+| Problem | Fix |
+|---|---|
+| `No CV PDF` | Put a `.pdf` file in `cv/` |
+| Login page | Sign in in the browser, press Enter in the terminal |
+| Nothing applies | Check the search URL has jobs + Easy Apply |
+| Python missing | Install Python 3 from python.org |

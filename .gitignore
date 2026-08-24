@@ -15,6 +15,11 @@ cv/*.pdf
 .env
 .env.*
 
+# Offline terminal session + browser login profile + python env
+.offline-session.json
+.browser-profile/
+.venv/
+
 # Session locale Cursor / Playwright
 .cursor/mcp.json
 playwright-linkedin-profile/
